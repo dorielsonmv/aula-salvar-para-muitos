@@ -1,4 +1,4 @@
-package com.devsuperior.uri2602;
+package com.devsuperior.uri2602.dto;
 
 import com.devsuperior.uri2602.projections.CustomerMinProjection;
 
@@ -21,5 +21,12 @@ public class CustomerMinDTO {
 
     public void setName(String name) {
         this.name = name;
+    }
+
+    @Override
+    public String toString() {
+        return "CustomerMinDTO{" +
+                "name='" + name + '\'' +
+                '}';
     }
 }
